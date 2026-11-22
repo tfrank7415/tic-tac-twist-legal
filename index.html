@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Twist — Support &amp; Legal</title>
+  <style>
+    :root {
+      --bg: #070614;
+      --surface: #110F29;
+      --border: #2B2660;
+      --cyan: #00F5FF;
+      --magenta: #FF007F;
+      --lime: #B0FF00;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at 15% 15%, rgba(0, 245, 255, 0.08), transparent 45%),
+                  radial-gradient(circle at 85% 85%, rgba(255, 0, 127, 0.08), transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      text-align: center;
+      box-shadow: 0 0 32px rgba(0, 245, 255, 0.12);
+    }
+    .brand {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      margin: 0 0 8px;
+    }
+    .brand span { color: var(--cyan); }
+    p {
+      color: var(--muted);
+      line-height: 1.6;
+      margin: 0 0 24px;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      padding: 13px 18px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 15px;
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.03);
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    a.btn:hover {
+      border-color: var(--cyan);
+      transform: translateY(-1px);
+    }
+    a.btn.primary {
+      background: var(--cyan);
+      color: #070614;
+      border-color: var(--cyan);
+    }
+    .footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1 class="brand">TIC TAC <span>TWIST</span></h1>
+    <p>Tactical 3&times;3 neon arcade strategy with Swap Gates, Free Block Barriers, Ranked Leagues, and 30 handcrafted Twist Puzzles.</p>
+    <div class="links">
+      <a class="btn primary" href="./privacy.html">Privacy Policy</a>
+      <a class="btn" href="./terms.html">Terms of Use</a>
+      <a class="btn" href="mailto:tictactwistdevs@gmail.com?subject=Tic%20Tac%20Twist%20Support">Contact Support (tictactwistdevs@gmail.com)</a>
+    </div>
+    <div class="footer">&copy; 2026 Tic Tac Twist Developers. All rights reserved.</div>
+  </main>
+</body>
+</html>
